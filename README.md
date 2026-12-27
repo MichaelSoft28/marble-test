@@ -4,7 +4,7 @@ A rough mixed reality test for Meta Quest 3. A tiny copy of your real room sits 
 
 **Try it:** open https://michaelsoft28.github.io/marble-test/ in the browser on your Quest and press Start. Scan your room with Space Setup first, and clear some floor.
 
-It's gray on purpose. This only tests whether the idea is fun.
+It's rough on purpose. This only tests whether the idea is fun.
 
 **Privacy:** your room scan stays on the headset. The page doesn't send anything anywhere, and there are no accounts, cookies or tracking.
 
